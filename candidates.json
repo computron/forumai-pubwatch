@@ -670,5 +670,19 @@
   "ack": "",
   "note": "ChemRxiv blocks automated download (Cloudflare); open the link and read the acknowledgement.",
   "tab": "no_funding"
+ },
+ {
+  "first_seen": "2026-12-01",
+  "id": "10.1016/j.cryobiol.2026.105731",
+  "link": "https://doi.org/10.1016/j.cryobiol.2026.105731",
+  "date": "2026-11-28",
+  "source": "Cryobiology",
+  "type": "article",
+  "title": "BUILDING AN AI-DRIVEN DISCOVERY ENGINE FOR CRYOBIOLOGY",
+  "pis": "Markus Buehler",
+  "authors": "Matthew J. Powell-Palm, Markus J. Buehler, Jonathan L. Belof, Christopher Austin, Sebastian Eriksson Giwa, Adam Z. Higgins",
+  "ack": "",
+  "note": "full text not reachable; Crossref funders: none listed. Check the acknowledgement by hand.",
+  "tab": "no_funding"
  }
 ]
