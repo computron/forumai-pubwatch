@@ -684,5 +684,61 @@
   "ack": "",
   "note": "full text not reachable; Crossref funders: none listed. Check the acknowledgement by hand.",
   "tab": "no_funding"
+ },
+ {
+  "first_seen": "2026-12-08",
+  "id": "2611.41809",
+  "link": "https://arxiv.org/abs/2611.41809",
+  "date": "2026-11-30",
+  "source": "arXiv",
+  "type": "preprint",
+  "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+  "pis": "Markus Buehler",
+  "authors": "Lee Marom, Markus J. Buehler",
+  "ack": "ffice of Advanced Scientific Computing Research and Office of Basic Energy Sciences, Scientific Discovery through Advanced Computing (SciDAC) program under the FORUM-AI project. Author contributions L.M. and M.J.B. jointly conceived th",
+  "note": "",
+  "tab": "new_papers"
+ },
+ {
+  "first_seen": "2026-12-08",
+  "id": "2611.41498",
+  "link": "https://arxiv.org/abs/2611.41498",
+  "date": "2026-11-30",
+  "source": "arXiv",
+  "type": "preprint",
+  "title": "Isotropic Failure Without Symmetry: Stochastic Fracture Topology Optimization Converges on and Rivals Bioinspired Architected Materials",
+  "pis": "Markus Buehler",
+  "authors": "Jaime A. Berkovich, Markus J. Buehler",
+  "ack": "ffice of Advanced Scientific Computing Research and Office of Basic Energy Sciences, Scientific Discovery through Advanced Computing (SciDAC) program under the FORUM-AI project. Additional support was provided by DARPA (Scaling knowledge graphs for",
+  "note": "",
+  "tab": "new_papers"
+ },
+ {
+  "first_seen": "2026-12-08",
+  "id": "2612.03341",
+  "link": "https://arxiv.org/abs/2612.03341",
+  "date": "2026-12-02",
+  "source": "arXiv",
+  "type": "preprint",
+  "title": "MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation",
+  "pis": "Anubhav Jain, Massimiliano Lupo Pasini",
+  "authors": "Massimiliano Lupo Pasini, Zekun Chen, Anubhav Jain",
+  "ack": "Scientific Computing Research (ASCR) and Basic Energy Sciences (BES) programs, including the Scientific Discovery through Advanced Computing (SciDAC) project “FORUM-AI: Foundation Models Orchestrating Reasoning Agents to Uncover Materials Advances",
+  "note": "",
+  "tab": "new_papers"
+ },
+ {
+  "first_seen": "2026-12-08",
+  "id": "10.1038/s41586-026-11291-z",
+  "link": "https://doi.org/10.1038/s41586-026-11291-z",
+  "date": "2026-12-02",
+  "source": "Nature",
+  "type": "article",
+  "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+  "pis": "Maria Chan",
+  "authors": "Zhiheng Lyu, Lehan Yao, Carlos Lange Bassani, Xingzhi Wang, Jun‐Seo Lee, Sohini Mandal, Proloy Nandi, Shengsong Yang, Binyu Wu, John R. Crockett, Jiahui Li, Sindy Liu, Falon C. Kalutantirige, Seoeun Seol, Jiwoong Park, Maria K. Y. Chan, Gregory S. Girolami, Robert F. Klie, A. Paul Alivisatos, Michael Engel, Qian Chen",
+  "ack": "",
+  "note": "full text not reachable; Crossref funders: National Science Foundation, U.S. Department of Energy, European Commission, Deutsche Forschungsgemeinschaft, University of Illinois at Urbana-Champaign, Office of Science, University of Illinois at Chicago, Division of Materials Research, Division of Chemistry, Basic Energy Sciences. Check the acknowledgement by hand.",
+  "tab": "no_funding"
  }
 ]
