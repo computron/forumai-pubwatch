@@ -740,5 +740,33 @@
   "ack": "",
   "note": "full text not reachable; Crossref funders: National Science Foundation, U.S. Department of Energy, European Commission, Deutsche Forschungsgemeinschaft, University of Illinois at Urbana-Champaign, Office of Science, University of Illinois at Chicago, Division of Materials Research, Division of Chemistry, Basic Energy Sciences. Check the acknowledgement by hand.",
   "tab": "no_funding"
+ },
+ {
+  "first_seen": "2026-12-15",
+  "id": "2612.15846",
+  "link": "https://arxiv.org/abs/2612.15846",
+  "date": "2026-12-09",
+  "source": "arXiv",
+  "type": "preprint",
+  "title": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+  "pis": "Massimiliano Lupo Pasini",
+  "authors": "Linda Ungerboeck, Arindam Chowdhury, Massimiliano Lupo Pasini, Prasanna Balaprakash",
+  "ack": "ffice of Advanced Scientific Computing Research and Office of Basic Energy Sciences, Scientific Discovery through Advanced Computing (SciDAC) program under the FORUM-AI project. This research used resources of the Oak Ridge Leadership Computing Fac",
+  "note": "",
+  "tab": "new_papers"
+ },
+ {
+  "first_seen": "2026-12-15",
+  "id": "2612.19381",
+  "link": "https://arxiv.org/abs/2612.19381",
+  "date": "2026-12-11",
+  "source": "arXiv",
+  "type": "preprint",
+  "title": "Supersonic fracture proved from the interatomic potential",
+  "pis": "Markus Buehler",
+  "authors": "Markus J. Buehler",
+  "ack": "ffice of Advanced Scientific Computing Research and Office of Basic Energy Sciences, Scientific Discovery through Advanced Computing (SciDAC) program under the FORUM-AI project. Support was provided by DARPA-DSO (Scaling knowledge graphs for discov",
+  "note": "",
+  "tab": "new_papers"
  }
 ]
