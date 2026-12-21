@@ -768,5 +768,19 @@
   "ack": "ffice of Advanced Scientific Computing Research and Office of Basic Energy Sciences, Scientific Discovery through Advanced Computing (SciDAC) program under the FORUM-AI project. Support was provided by DARPA-DSO (Scaling knowledge graphs for discov",
   "note": "",
   "tab": "new_papers"
+ },
+ {
+  "first_seen": "2026-12-21",
+  "id": "10.1016/j.xcrp.2026.103717",
+  "link": "https://doi.org/10.1016/j.xcrp.2026.103717",
+  "date": "2026-12-19",
+  "source": "Cell Reports Physical Science",
+  "type": "article",
+  "title": "From images to executable instruments for agentic physical science",
+  "pis": "Markus Buehler",
+  "authors": "Markus J. Buehler",
+  "ack": "",
+  "note": "full text not reachable; Crossref funders: National Science Foundation, U.S. Department of Energy, Defense Advanced Research Projects Agency. Check the acknowledgement by hand.",
+  "tab": "no_funding"
  }
 ]
