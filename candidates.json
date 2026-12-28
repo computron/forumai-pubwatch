@@ -782,5 +782,19 @@
   "ack": "",
   "note": "full text not reachable; Crossref funders: National Science Foundation, U.S. Department of Energy, Defense Advanced Research Projects Agency. Check the acknowledgement by hand.",
   "tab": "no_funding"
+ },
+ {
+  "first_seen": "2026-12-28",
+  "id": "10.11578/dc.20261221.1",
+  "link": "https://doi.org/10.11578/dc.20261221.1",
+  "date": "2026-12-22",
+  "source": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+  "type": "software",
+  "title": "MATSIM-AGENTS v2.0",
+  "pis": "Massimiliano Lupo Pasini",
+  "authors": "Massimiliano Lupo Pasini, Oak Ridge national Laboratory",
+  "ack": "",
+  "note": "full text not reachable; Crossref funders: Office of Science. Check the acknowledgement by hand.",
+  "tab": "no_funding"
  }
 ]
